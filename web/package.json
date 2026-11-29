@@ -2,6 +2,7 @@
   "name": "helmet-violation-detection",
   "private": true,
   "version": "1.0.0",
+  "description": "Detects motorcycle riders without helmets in a live camera feed or photo, reads the number plate with OCR and issues challans, with a YOLOv8 model that runs in the browser.",
   "type": "module",
   "scripts": {
     "dev": "vite",

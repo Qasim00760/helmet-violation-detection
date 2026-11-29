@@ -1,10 +1,23 @@
+# Python
 __pycache__/
 *.pyc
 .venv/
 venv/
 models/*.onnx
-web/node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node and build output
+node_modules/
 web/dist/
+dist/
+build/
 web/public/ocr/
 web/*.tsbuildinfo
+
+# OS
 .DS_Store
+Thumbs.db
